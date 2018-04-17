@@ -42,6 +42,6 @@ Pour cela, l'utilisateur peut diriger le tampon. En effectuant un saut, la surfa
 
 ### Commandes (détection de mouvements activée)
 
-* Droit - Modifier l'orientation du tampon dans le sens des aiguilles d'une montre (tant que direction maintenue)
-* Gauche - Modifier l'orientation du tampon dans le sens inverse des aiguilles d'une montre (tant que direction maintenue)
-* Haut - Faire sauter et bouger le tampon une seule fois
+* Droit - Modifier l'orientation du tampon dans le sens des aiguilles d'une montre
+* Gauche - Modifier l'orientation du tampon dans le sens inverse des aiguilles d'une montre
+* Bouton "Flèche haut" - Faire sauter et bouger le tampon une seule fois
