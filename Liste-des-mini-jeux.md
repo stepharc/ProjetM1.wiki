@@ -64,4 +64,4 @@ Le joueur contrôle la caméra du jeu avec un viseur et doit aider une balle à 
 ### Commandes
 
 * Stick - Déplacer viseur
-* Bouton Flèche Droite (ou X) - Tirer projectiles
+* Bouton Flèche Droite (ou X) - Activer éléments visés
