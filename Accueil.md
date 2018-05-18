@@ -1,0 +1,2 @@
+Bienvenue sur le Wiki du projet "Visualisation et Manipulation d'objets 3D en Réalité Virtuelle" à destination du master informatique. Ce projet a pour but de nous aider à manipuler divers objets 3D grâce au logiciel Unity.
+Dans ce Wiki, vous trouverez les divers mini jeux que l'on a créé afin de présenter les différents outils que nous propose Unity.
