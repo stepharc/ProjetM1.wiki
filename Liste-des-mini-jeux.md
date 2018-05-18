@@ -24,11 +24,13 @@ La bille ne peut tomber de la surface de jeu, tout comme elle ne peut pas traver
 
 ### Commandes (détection de mouvements désactivée)
 
-* Stick droit - Pencher le plateau
+* Stick - Pencher le plateau
+* Bouton Flèche Droite (ou X) - Activer la détection de mouvements
 
 ### Commandes (détection de mouvements activée)
 
-* Joycon droit - Pencher le plateau
+* Joycon - Pencher le plateau
+* Bouton Flèche Gauche (ou B) - Désactiver la détection de mouvements
 
 ## Tampon 
 ### Description du jeu
@@ -45,3 +47,21 @@ Pour cela, l'utilisateur peut diriger le tampon. En effectuant un saut, la surfa
 * Droit - Modifier l'orientation du tampon dans le sens des aiguilles d'une montre
 * Gauche - Modifier l'orientation du tampon dans le sens inverse des aiguilles d'une montre
 * Bouton "Flèche haut" - Faire sauter et bouger le tampon une seule fois
+
+## Chamboule Tout
+### Description du jeu
+Dans ce mini-jeu, le joueur contrôle un canon qui peut tirer des projectiles. Avec les projectiles, il doit déséquilibrer les structures cibles pour qu'elle tombe hors de la zone.
+
+### Commandes
+
+* Stick - Déplacer le canon
+* Bouton Flèche Droite (ou X) - Tirer projectiles
+
+## Gravity
+### Description du jeu
+Le joueur contrôle la caméra du jeu avec un viseur et doit aider une balle à suivre correctement son chemin. Pour cela le joueur doit chercher les différents éléments amovibles qu'il peut activer pour qu'ils se placent sur le chemin de la balle et l'amène jusqu'à sa destination.
+
+### Commandes
+
+* Stick - Déplacer viseur
+* Bouton Flèche Droite (ou X) - Tirer projectiles
