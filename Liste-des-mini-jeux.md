@@ -13,8 +13,8 @@ Pour augmenter la difficulté, le ballon ne cesse de se dégonfler au fil du tem
 
 ## Labyrinthe 
 ### Description du jeu
-Dans ce mini-jeu, l'utilisateur contrôle une surface rectangulaire, trouée en son centre, sur laquelle se trouve une bille à l'entrée d'un labyrinthe.
-Le principe du jeu est simple : le joueur doit diriger la bille vers l'arrivée du labyrinthe symbolisée par le trou au sein de la surface de jeu le plus rapidement possible.
+Dans ce mini-jeu, l'utilisateur contrôle une surface rectangulaire sur laquelle se trouve une bille à l'entrée d'un labyrinthe.
+Le principe du jeu est simple : le joueur doit diriger la bille vers l'arrivée du labyrinthe symbolisée par un cube.
 La bille ne peut tomber de la surface de jeu, tout comme elle ne peut pas traverser les murs du labyrinthe, ni passer au dessus de ceux-ci. Le plateau de jeu ne peut être penché qu'assez légèrement dans tous les sens pour permettre le déplacement de la bille sur la surface : le joueur ne peut donc pas retourner le plateau par exemple.
 
 ### Commandes (détection de mouvements désactivée)
